@@ -29,11 +29,11 @@ store = {
         },
         optionalOrderedList: []
     }
-    bookings: {
-        bookingId: {
-            bookingData,
-            user: {userData of user that booked}.
-            property: {propertyData for the booking}
+    reviews: {
+        reviewId: {
+            reviewData,
+            user: {userData of user that reviewed}.
+            property: {propertyData for the review}
         },
         optionalOrderedList: []
     }
