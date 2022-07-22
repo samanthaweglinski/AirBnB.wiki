@@ -28,7 +28,7 @@ store = {
             images: {normalizedImageData}
         },
         optionalOrderedList: []
-    }
+    },
     reviews: {
         reviewId: {
             reviewData,
