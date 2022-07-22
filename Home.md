@@ -56,3 +56,4 @@ store = {
 * Properties
 * Users
 * Reviews
+* Bookings
