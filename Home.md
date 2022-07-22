@@ -7,10 +7,10 @@
 ## Pseudocode of your Redux State Shape
 <!-- store = {
     session: {},
-    spots: {
+    properties: {
         ...normalizedData, optionalOrderedList: []
         },
-    reviewsForOneSpot: {
+    reviewsForOneProperty: {
         ...normalizedData, optionalOrderedList: []
         },
     bookings: {
@@ -23,9 +23,9 @@
 ```js
 store = {
     session: {},
-    spots: {
-        spotId: {
-            spotData,
+    properties: {
+        propertyId: {
+            propertyData,
             reviews:{
                 reviewId: {
                         reviewData,
@@ -40,7 +40,7 @@ store = {
         bookingId: {
             bookingData,
             user: {userData of user that booked}.
-            spot: {spotData for the booking}
+            property: {propertyData for the booking}
         },
         optionalOrderedList: []
     }
