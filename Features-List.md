@@ -1,0 +1,4 @@
+* Properties
+* Users
+* Reviews
+* Bookings
