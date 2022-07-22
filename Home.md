@@ -1,4 +1,4 @@
-# Welcome to the Propdnd wiki!
+# Welcome to the Propdnd Wiki!
 
 ## Database Schema Image with Relationships
 
