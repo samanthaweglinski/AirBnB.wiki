@@ -1,2 +1,3 @@
-* Properties
-* Reviews
+* Login/Signup/Signout
+* Properties CRUD
+* Reviews CRUD
