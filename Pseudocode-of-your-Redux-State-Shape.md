@@ -1,41 +1,15 @@
-<!-- store = {
-    session: {},
-    properties: {
-        ...normalizedData, optionalOrderedList: []
-        },
-    reviewsForOneProperty: {
-        ...normalizedData, optionalOrderedList: []
-        },
-    bookings: {
-        ...normalizedData, optionalOrderedList: []
-        },
-    images: {
-        ...normalizedData, optionalOrderedList: []
-        }
-} -->
 ```js
 store = {
     session: {},
     properties: {
-        propertyId: {
+        property: {
             propertyData,
-            reviews:{
-                reviewId: {
-                        reviewData,
-                        user: {userData for who reviewed}
-                    }
-            },
-            images: {normalizedImageData}
-        },
-        optionalOrderedList: []
+        }
     },
     reviews: {
         reviewId: {
             reviewData,
-            user: {userData of user that reviewed}.
-            property: {propertyData for the review}
-        },
-        optionalOrderedList: []
+        }
     }
 }
 ```
