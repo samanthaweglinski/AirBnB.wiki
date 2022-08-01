@@ -14,7 +14,7 @@
 # Reviews
 * All reviews for a specific property are displayed on the property detail page.
 * Logged in users can create a review on a property detail page.
-* If user already left a review for a spot, another review is not allowed to be created.
+* A user can only leave one review per property.
 * Logged in users can see all their past reviews.
 * Logged in users can edit their previously written reviews.
 * Logged in users can delete their previously written reviews.
